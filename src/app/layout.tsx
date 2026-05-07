@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "The Human Library · 人类图书馆" }],
     title: "The Human Library",
     description:
       "A sanctuary of timeless wisdom and interactive practice — across civilizations, across centuries.",
@@ -37,6 +38,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "The Human Library",
     description: "Wisdom, emotion, story, practice — bilingual & interactive.",
