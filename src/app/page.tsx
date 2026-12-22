@@ -211,6 +211,79 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {/* SOVEREIGN SHELF */}
+      <section className="border-t border-[var(--rule)] bg-[var(--bg-alt)]/60">
+        <div className="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-24">
+          <div className="max-w-3xl mb-10">
+            <div className="font-body text-[10px] tracking-[0.32em] uppercase text-[var(--ember)] mb-3">
+              {lang === "zh" ? "XI · 主权书架与执行基础设施" : "XI · Sovereign Shelf & Execution Stack"}
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl leading-tight">
+              {lang === "zh"
+                ? "把文明智慧，变成可拥有的个人基础设施。"
+                : "Turn timeless wisdom into owned infrastructure."}
+            </h2>
+            <p className="mt-4 font-body text-sm md:text-base text-[var(--ink-soft)] leading-relaxed">
+              {lang === "zh"
+                ? "只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。"
+                : "Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,663 in fragmented SaaS subscriptions. After 29 days auditing 80 live MCP & x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets."}
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6">
+            <a
+              href="https://psyverse.fun/pay?src=the-human-library"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-[var(--ember)]/50 bg-[var(--bg)] p-7 hover:border-[var(--ember)] transition-colors"
+            >
+              <div className="font-body text-[10px] tracking-[0.26em] uppercase text-[var(--ember)] mb-2">
+                {lang === "zh" ? "五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999" : "Master Edition · $29 / $49 · 1v1 $499"}
+              </div>
+              <h3 className="font-display text-2xl md:text-3xl leading-tight group-hover:text-[var(--ember)] transition-colors">
+                {lang === "zh" ? "《现实主权：一人工业联合体》" : "Reality Sovereignty"}
+              </h3>
+              <p className="mt-3 font-body text-sm text-[var(--ink-soft)] leading-relaxed">
+                {lang === "zh"
+                  ? "18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。"
+                  : "180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for building an autonomous AI-native operation."}
+              </p>
+              <div className="mt-5 font-body text-xs tracking-[0.18em] uppercase text-[var(--ember)]">
+                {lang === "zh" ? "前往数字自贩机解锁 →" : "Unlock via psyverse.fun/pay →"}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=the-human-library"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-[var(--rule)] bg-[var(--bg)] p-7 hover:border-[var(--ember)] transition-colors"
+            >
+              <div className="font-body text-[10px] tracking-[0.26em] uppercase text-[var(--ink-soft)] mb-2">
+                {lang === "zh" ? "生产级套件 · $59 打包（单买 $1,663）" : "Production Bundle · $59 vs $1,663"}
+              </div>
+              <h3 className="font-display text-2xl md:text-3xl leading-tight group-hover:text-[var(--ember)] transition-colors">
+                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+              </h3>
+              <p className="mt-3 font-body text-sm text-[var(--ink-soft)] leading-relaxed">
+                {lang === "zh"
+                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。"
+                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut."}
+              </p>
+              <div className="mt-5 font-body text-xs tracking-[0.18em] uppercase text-[var(--ink)] group-hover:text-[var(--ember)]">
+                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+              </div>
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-6 font-body text-xs tracking-[0.16em] uppercase text-[var(--ink-soft)]">
+            <a href="https://ai-for-money.psyverse.fun/?src=the-human-library" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--ember)] transition-colors">
+              {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=the-human-library" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--ember)] transition-colors">
+              {lang === "zh" ? "微信 · 支付宝 · Base USDC · PayPal ↗" : "WeChat · Alipay · Base USDC · PayPal ↗"}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

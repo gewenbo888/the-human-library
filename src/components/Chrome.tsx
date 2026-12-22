@@ -124,6 +124,18 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
             </div>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <a className="hover:text-[var(--ember)]" href="https://psyverse.fun/pay?src=the-human-library" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "《现实主权》(¥99/¥199)" : "Reality Sovereignty ($29/$49)"}
+            </a>
+            <a className="hover:text-[var(--ember)]" href="https://sovereign-ai.psyverse.fun/?src=the-human-library" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "77 套 AI 源码 ($59)" : "77 AI Kits ($59)"}
+            </a>
+            <a className="hover:text-[var(--ember)]" href="https://ai-for-money.psyverse.fun/?src=the-human-library" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "AI 搞钱配方" : "AI for Money"}
+            </a>
+            <a className="hover:text-[var(--ember)]" href="https://psyverse.fun/payment?src=the-human-library" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "统一收款" : "Payment"}
+            </a>
             <Link className="hover:text-[var(--ember)]" href="/sanctuary">
               {lang === "zh" ? "心理求助" : "If you're struggling"}
             </Link>
