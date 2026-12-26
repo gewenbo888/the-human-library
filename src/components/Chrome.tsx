@@ -113,7 +113,46 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
 
       <main className="min-h-[80vh]">{children}</main>
 
-      <footer className="border-t border-[var(--rule)] mt-24">
+      <aside className="border-t border-[var(--rule)] bg-[var(--bg-alt)]/50">
+        <div className="max-w-7xl mx-auto px-4 md:px-8 py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div className="font-body text-xs md:text-sm text-[var(--ink-soft)]">
+            <span className="text-[var(--ember)] uppercase tracking-[0.2em] text-[10px] mr-3">
+              {lang === "zh" ? "随身带走的离线工具" : "Owned Offline Toolkits"}
+            </span>
+            {lang === "zh"
+              ? "把这里的思考带回日常：CBT 认知韧性 App ($9.99/¥29) · 21 天多巴胺重置 ($4.99/¥19) · 18 万字《现实主权》($29/¥99)"
+              : "Take this practice offline: CBT Resilience App ($9.99) · 21-Day Dopamine Reset ($4.99) · Reality Sovereignty ($29)"}
+          </div>
+          <div className="flex flex-wrap gap-2.5 shrink-0 font-body text-xs tracking-wider uppercase">
+            <a
+              href="https://psyverse.fun/pay?src=the-human-library&sku=cbt#arsenal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-[var(--ember)] px-3.5 py-2 text-[var(--ember)] hover:bg-[var(--ember)] hover:text-[var(--bg)] transition-colors"
+            >
+              {lang === "zh" ? "CBT 工具包 · ¥29 →" : "CBT Kit · $9.99 →"}
+            </a>
+            <a
+              href="https://psyverse.fun/pay?src=the-human-library&sku=dopamine#arsenal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-[var(--rule)] px-3.5 py-2 hover:border-[var(--ember)] transition-colors"
+            >
+              {lang === "zh" ? "多巴胺重置 · ¥19 →" : "Dopamine Reset · $4.99 →"}
+            </a>
+            <a
+              href="https://psyverse.fun/pay?src=the-human-library&sku=master#checkout"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-[var(--rule)] px-3.5 py-2 hover:border-[var(--ember)] transition-colors"
+            >
+              {lang === "zh" ? "《现实主权》· ¥99 →" : "Reality Sovereignty · $29 →"}
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <footer className="border-t border-[var(--rule)]">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 font-body text-[12px] text-[var(--ink-soft)] flex flex-col md:flex-row gap-3 md:gap-8 justify-between items-start md:items-center">
           <div>
             <div className="font-display text-base text-[var(--ink)]">The Human Library · 人类图书馆</div>
@@ -124,11 +163,14 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
             </div>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <a className="hover:text-[var(--ember)]" href="https://psyverse.fun/pay?src=the-human-library" target="_blank" rel="noopener noreferrer">
+            <a className="hover:text-[var(--ember)]" href="https://psyverse.fun/pay?src=the-human-library&sku=master#checkout" target="_blank" rel="noopener noreferrer">
               {lang === "zh" ? "《现实主权》(¥99/¥199)" : "Reality Sovereignty ($29/$49)"}
             </a>
+            <a className="hover:text-[var(--ember)]" href="https://psyverse.fun/pay?src=the-human-library&sku=cbt#arsenal" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "CBT 工具箱 (¥29)" : "CBT Kit ($9.99)"}
+            </a>
             <a className="hover:text-[var(--ember)]" href="https://sovereign-ai.psyverse.fun/?src=the-human-library" target="_blank" rel="noopener noreferrer">
-              {lang === "zh" ? "77 套 AI 源码 ($59)" : "77 AI Kits ($59)"}
+              {lang === "zh" ? "83 AI 工具 ($59)" : "83 AI Tools ($59)"}
             </a>
             <a className="hover:text-[var(--ember)]" href="https://ai-for-money.psyverse.fun/?src=the-human-library" target="_blank" rel="noopener noreferrer">
               {lang === "zh" ? "AI 搞钱配方" : "AI for Money"}
